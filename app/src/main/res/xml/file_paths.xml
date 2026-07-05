@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <!-- Allows sharing files from app's internal files dir -->
+    <files-path name="app_files" path="." />
+    <!-- Allows sharing from external files dir (downloads, media) -->
+    <external-files-path name="external_files" path="." />
+    <!-- Allows sharing from device external storage -->
+    <external-path name="external_storage" path="." />
+    <!-- Allows sharing from cache -->
+    <cache-path name="app_cache" path="." />
+</paths>

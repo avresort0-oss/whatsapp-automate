@@ -1,0 +1,6 @@
+{
+  "name": "WhatsApp Automate",
+  "description": "A powerful, clean tool for sending bulk messages to client lists on WhatsApp, supporting template groups and automatic accessibility clicking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

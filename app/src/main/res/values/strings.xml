@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">WhatsApp Automate</string>
+    <string name="accessibility_service_description">Automates clicking the WhatsApp send button for bulk messaging campaigns.</string>
+</resources>
